@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="cover-title">
+  <title id="cover-title">Smoke from a grilled-pork cart drifts under the elevated train tracks on a Bangkok side street at dawn.</title>
+  <!-- STORIES cover No. 0002, original illustration for this site. Dawn, elevated track, grill cart, two riders from behind. -->
+  <rect width="1600" height="900" fill="#4A3F52"/>
+  <rect y="120" width="1600" height="110" fill="#6E6274"/>
+  <rect y="230" width="1600" height="120" fill="#9A919B"/>
+  <rect y="350" width="1600" height="90" fill="#B4ABB0"/>
+  <!-- low buildings, no signs -->
+  <g fill="#5C5162">
+    <rect x="0" y="330" width="230" height="310"/><rect x="240" y="380" width="170" height="260"/>
+    <rect x="1120" y="360" width="200" height="280"/><rect x="1330" y="300" width="270" height="340"/>
+  </g>
+  <g fill="#6B6070">
+    <rect x="30" y="370" width="60" height="40"/><rect x="120" y="370" width="60" height="40"/><rect x="30" y="440" width="60" height="40"/>
+    <rect x="1370" y="340" width="70" height="44"/><rect x="1470" y="340" width="70" height="44"/><rect x="1370" y="414" width="70" height="44"/><rect x="1160" y="400" width="60" height="40"/>
+  </g>
+  <!-- elevated track across the top third, on two pillars -->
+  <rect y="168" width="1600" height="50" fill="#2C2532"/>
+  <rect y="160" width="1600" height="10" fill="#3B3342"/>
+  <rect y="218" width="1600" height="8" fill="#241E29"/>
+  <rect x="360" y="226" width="74" height="430" fill="#2C2532"/>
+  <rect x="1176" y="226" width="74" height="430" fill="#2C2532"/>
+  <rect x="340" y="226" width="114" height="16" fill="#241E29"/><rect x="1156" y="226" width="114" height="16" fill="#241E29"/>
+  <!-- street at dawn -->
+  <rect y="640" width="1600" height="260" fill="#2A2330"/>
+  <rect y="640" width="1600" height="8" fill="#3B3342"/>
+  <!-- smoke from the grill rising toward the track -->
+  <g fill="#DCD5D8" opacity="0.55">
+    <circle cx="700" cy="520" r="34"/><circle cx="726" cy="470" r="40"/><circle cx="692" cy="414" r="46"/>
+    <circle cx="738" cy="356" r="52"/><circle cx="700" cy="296" r="50"/><circle cx="752" cy="250" r="44"/>
+  </g>
+  <!-- grilled-pork cart -->
+  <g>
+    <rect x="560" y="566" width="300" height="20" fill="#3B3342"/>
+    <rect x="574" y="586" width="272" height="120" fill="#6B5A4A"/>
+    <rect x="574" y="586" width="272" height="10" fill="#7C6A58"/>
+    <rect x="590" y="552" width="240" height="16" fill="#F2A541"/>
+    <g fill="#8A4A2E">
+      <rect x="604" y="540" width="26" height="12" rx="4"/><rect x="644" y="540" width="26" height="12" rx="4"/><rect x="684" y="540" width="26" height="12" rx="4"/>
+      <rect x="724" y="540" width="26" height="12" rx="4"/><rect x="764" y="540" width="26" height="12" rx="4"/>
+    </g>
+    <g stroke="#C9B9A0" stroke-width="3"><path d="M600 546 L612 546 M640 546 L652 546 M680 546 L692 546 M720 546 L732 546 M760 546 L772 546"/></g>
+    <circle cx="610" cy="728" r="26" fill="#1A1520"/><circle cx="810" cy="728" r="26" fill="#1A1520"/>
+    <rect x="846" y="600" width="60" height="10" rx="5" fill="#3B3342"/>
+  </g>
+  <!-- two motorbike-taxi riders on plastic stools, seen from behind -->
+  <g>
+    <rect x="958" y="736" width="70" height="14" rx="4" fill="#3D5A86"/><rect x="964" y="750" width="8" height="48" fill="#334C72"/><rect x="1014" y="750" width="8" height="48" fill="#334C72"/>
+    <path d="M944 740 L948 640 Q950 610 993 606 Q1036 610 1040 640 L1044 740 Z" fill="#F28C28"/>
+    <path d="M972 612 L993 656 L1014 612" fill="none" stroke="#1E1A22" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="993" cy="578" r="30" fill="#1E1A22"/>
+    <rect x="1104" y="736" width="70" height="14" rx="4" fill="#9E4A3F"/><rect x="1110" y="750" width="8" height="48" fill="#8A3F36"/><rect x="1160" y="750" width="8" height="48" fill="#8A3F36"/>
+    <path d="M1090 740 L1094 646 Q1096 618 1139 614 Q1182 618 1184 646 L1188 740 Z" fill="#F28C28"/>
+    <path d="M1118 620 L1139 662 L1160 620" fill="none" stroke="#1E1A22" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="1139" cy="586" r="30" fill="#1E1A22"/>
+  </g>
+</svg>

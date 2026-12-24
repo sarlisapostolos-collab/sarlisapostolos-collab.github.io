@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="cover-title">
+  <title id="cover-title">A motorbike with a plain delivery box idles on a Kuala Lumpur back street at night.</title>
+  <!-- STORIES cover No. 0008, original illustration for this site. Back street, towers behind, plain box. -->
+  <rect width="1600" height="900" fill="#1A1520"/>
+  <!-- towers in the top third -->
+  <g fill="#262030">
+    <rect x="560" y="70" width="70" height="420"/><rect x="650" y="150" width="60" height="340"/>
+    <rect x="880" y="40" width="64" height="450"/><rect x="960" y="40" width="64" height="450"/>
+    <path d="M880 40 L912 6 L944 40 Z M960 40 L992 6 L1024 40 Z"/>
+    <rect x="1080" y="120" width="90" height="370"/><rect x="1190" y="190" width="70" height="300"/>
+  </g>
+  <g fill="#F2A541" opacity="0.7">
+    <rect x="574" y="100" width="42" height="5"/><rect x="574" y="140" width="42" height="5"/><rect x="574" y="220" width="42" height="5"/>
+    <rect x="892" y="70" width="40" height="5"/><rect x="892" y="110" width="40" height="5"/><rect x="892" y="190" width="40" height="5"/><rect x="892" y="270" width="40" height="5"/>
+    <rect x="972" y="90" width="40" height="5"/><rect x="972" y="170" width="40" height="5"/><rect x="972" y="250" width="40" height="5"/>
+    <rect x="1094" y="150" width="62" height="5"/><rect x="1094" y="230" width="62" height="5"/>
+  </g>
+  <g fill="#EFE6D8" opacity="0.6">
+    <rect x="662" y="180" width="36" height="5"/><rect x="662" y="260" width="36" height="5"/><rect x="892" y="150" width="40" height="5"/>
+    <rect x="972" y="130" width="40" height="5"/><rect x="972" y="210" width="40" height="5"/><rect x="1202" y="220" width="46" height="5"/><rect x="1094" y="190" width="62" height="5"/>
+  </g>
+  <!-- back street: walls on both sides, shuttered shopfronts, no signs -->
+  <path d="M0 300 L360 340 L360 640 L0 720 Z" fill="#221C29"/>
+  <path d="M1600 290 L1240 336 L1240 640 L1600 720 Z" fill="#221C29"/>
+  <g fill="#2C2533">
+    <path d="M40 420 L300 448 L300 600 L40 640 Z"/>
+    <path d="M1560 410 L1300 444 L1300 600 L1560 640 Z"/>
+  </g>
+  <g stroke="#1A1520" stroke-width="3">
+    <path d="M40 460 L300 482 M40 500 L300 516 M40 540 L300 550 M40 580 L300 584"/>
+    <path d="M1560 452 L1300 478 M1560 494 L1300 512 M1560 536 L1300 546 M1560 578 L1300 580"/>
+  </g>
+  <!-- street lamp with the round sodium light -->
+  <rect x="236" y="250" width="10" height="420" fill="#3A3140"/>
+  <path d="M246 262 Q300 250 330 270" fill="none" stroke="#3A3140" stroke-width="8"/>
+  <circle cx="334" cy="282" r="16" fill="#F2A541"/>
+  <!-- wet road -->
+  <path d="M0 720 L360 640 L1240 640 L1600 720 L1600 900 L0 900 Z" fill="#17121B"/>
+  <g fill="#F2A541" opacity="0.35">
+    <rect x="322" y="690" width="22" height="6"/><rect x="316" y="716" width="34" height="6"/><rect x="326" y="744" width="16" height="6"/>
+  </g>
+  <g fill="#2A2330"><rect x="560" y="800" width="160" height="6"/><rect x="900" y="800" width="160" height="6"/></g>
+  <!-- motorbike idling, rider seen from behind, plain square box on the rack -->
+  <g>
+    <ellipse cx="800" cy="842" rx="150" ry="10" fill="#120E15"/>
+    <rect x="768" y="700" width="64" height="146" rx="26" fill="#0F0B12"/>
+    <rect x="752" y="664" width="96" height="44" rx="10" fill="#2A2533"/>
+    <rect x="782" y="680" width="36" height="12" rx="4" fill="#C8473B"/>
+    <path d="M700 612 L900 612 L888 700 L712 700 Z" fill="#33303D"/>
+    <rect x="690" y="420" width="220" height="198" rx="10" fill="#CFC6B8"/>
+    <rect x="690" y="420" width="220" height="22" rx="8" fill="#BDB3A4"/>
+    <rect x="782" y="500" width="36" height="10" rx="4" fill="#A79D8E"/>
+    <path d="M708 420 Q712 338 800 330 Q888 338 892 420 Z" fill="#2E3A4A"/>
+    <path d="M656 400 L708 392 L706 418 L652 424 Z M944 400 L892 392 L894 418 L948 424 Z" fill="#2E3A4A"/>
+    <circle cx="800" cy="296" r="50" fill="#26232C"/>
+    <path d="M756 300 Q800 268 844 300 L844 312 Q800 292 756 312 Z" fill="#3E3A47"/>
+    <ellipse cx="632" cy="402" rx="16" ry="10" fill="#8C8794"/><ellipse cx="968" cy="402" rx="16" ry="10" fill="#8C8794"/>
+    <g fill="#8C8794" opacity="0.5"><circle cx="880" cy="826" r="14"/><circle cx="908" cy="814" r="10"/><circle cx="930" cy="806" r="7"/></g>
+  </g>
+</svg>

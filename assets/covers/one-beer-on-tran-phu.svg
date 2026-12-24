@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="cover-title">
+  <title id="cover-title">A pink scooter helmet hangs from a parked motorbike on Nha Trang's bright beach road at night.</title>
+  <!-- STORIES cover No. 0005, original illustration for this site. Beach road at night, hotels lit floor by floor. -->
+  <rect width="1600" height="900" fill="#1C1620"/>
+  <!-- sea and beach on the left -->
+  <rect y="430" width="1600" height="90" fill="#221B27"/>
+  <g fill="#2E2634"><rect x="40" y="452" width="180" height="3"/><rect x="300" y="476" width="140" height="3"/><rect x="120" y="500" width="160" height="3"/></g>
+  <!-- hotel towers, lit floor by floor -->
+  <g>
+    <rect x="560" y="210" width="150" height="320" fill="#2A222E"/>
+    <rect x="730" y="120" width="190" height="410" fill="#251E29"/>
+    <rect x="940" y="250" width="140" height="280" fill="#2A222E"/>
+    <rect x="1100" y="90" width="210" height="440" fill="#231C27"/>
+    <rect x="1330" y="190" width="170" height="340" fill="#2A222E"/>
+    <rect x="1520" y="300" width="80" height="230" fill="#251E29"/>
+  </g>
+  <g fill="#EFE6D8" opacity="0.8">
+    <rect x="578" y="236" width="114" height="8"/><rect x="578" y="276" width="114" height="8"/><rect x="578" y="356" width="114" height="8"/>
+    <rect x="750" y="150" width="150" height="8"/><rect x="750" y="230" width="150" height="8"/><rect x="750" y="270" width="150" height="8"/><rect x="750" y="390" width="150" height="8"/>
+    <rect x="958" y="290" width="104" height="8"/><rect x="958" y="370" width="104" height="8"/>
+    <rect x="1120" y="120" width="170" height="8"/><rect x="1120" y="200" width="170" height="8"/><rect x="1120" y="320" width="170" height="8"/><rect x="1120" y="360" width="170" height="8"/>
+    <rect x="1348" y="220" width="134" height="8"/><rect x="1348" y="300" width="134" height="8"/><rect x="1348" y="420" width="134" height="8"/>
+  </g>
+  <g fill="#9FE8C4" opacity="0.75">
+    <rect x="578" y="316" width="114" height="8"/><rect x="750" y="310" width="150" height="8"/><rect x="958" y="330" width="104" height="8"/>
+    <rect x="1120" y="240" width="170" height="8"/><rect x="1348" y="260" width="134" height="8"/><rect x="1536" y="330" width="48" height="8"/>
+  </g>
+  <g fill="#F2A541" opacity="0.6">
+    <rect x="750" y="190" width="150" height="8"/><rect x="1120" y="160" width="170" height="8"/><rect x="1348" y="340" width="134" height="8"/>
+  </g>
+  <!-- promenade, seawall and road -->
+  <rect y="520" width="1600" height="380" fill="#19141C"/>
+  <rect y="520" width="1600" height="12" fill="#2F2733"/>
+  <rect y="640" width="1600" height="10" fill="#2F2733"/>
+  <g fill="#3A3140"><rect x="40" y="820" width="120" height="8"/><rect x="300" y="820" width="120" height="8"/><rect x="1180" y="820" width="120" height="8"/><rect x="1440" y="820" width="120" height="8"/></g>
+  <!-- roadside tent and folding table further along the road -->
+  <g transform="translate(1180 520)">
+    <path d="M0 40 L60 0 L180 0 L240 40 Z" fill="#3A3140"/>
+    <rect x="0" y="40" width="240" height="8" fill="#9FE8C4" opacity="0.8"/>
+    <rect x="10" y="48" width="6" height="80" fill="#4A4150"/><rect x="224" y="48" width="6" height="80" fill="#4A4150"/>
+    <rect x="66" y="96" width="110" height="8" fill="#8C8794"/>
+    <rect x="76" y="104" width="5" height="28" fill="#6F6A76"/><rect x="162" y="104" width="5" height="28" fill="#6F6A76"/>
+  </g>
+  <!-- parked scooter, side view, with the pink helmet hanging off the mirror -->
+  <g>
+    <circle cx="590" cy="772" r="58" fill="#0F0B12"/><circle cx="590" cy="772" r="22" fill="#3A3140"/>
+    <circle cx="880" cy="772" r="58" fill="#0F0B12"/><circle cx="880" cy="772" r="22" fill="#3A3140"/>
+    <path d="M520 742 Q520 676 586 668 L700 664 Q724 664 730 690 L742 734 L816 734 L842 640 Q850 612 876 610 L890 610 L874 690 Q910 708 912 760 L880 760 Q862 714 818 742 L620 748 Q600 712 560 724 Q536 730 530 750 Z" fill="#D9D2C9"/>
+    <rect x="560" y="638" width="196" height="34" rx="16" fill="#2A2230"/>
+    <path d="M880 612 L896 520 L910 520 L894 612 Z" fill="#B8B0A6"/>
+    <rect x="858" y="512" width="86" height="12" rx="6" fill="#4A4150"/>
+    <path d="M912 516 L930 452" stroke="#8C8794" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="934" cy="444" rx="18" ry="12" fill="#8C8794"/>
+    <path d="M934 456 L940 486" stroke="#2A2230" stroke-width="4"/>
+    <path d="M886 560 Q884 492 940 486 Q996 492 994 560 Z" fill="#E89AB4"/>
+    <path d="M900 498 L906 476 L918 492 Z M962 492 L974 476 L980 498 Z" fill="#E89AB4"/>
+    <rect x="886" y="546" width="108" height="16" rx="6" fill="#C9718F"/>
+    <path d="M904 562 Q910 600 932 606 M976 562 Q970 600 948 606" fill="none" stroke="#2A2230" stroke-width="4"/>
+    <ellipse cx="900" cy="704" rx="8" ry="6" fill="#F2A541" opacity="0.8"/>
+  </g>
+</svg>
